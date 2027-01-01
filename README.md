@@ -1,2 +1,2 @@
-# abroados
-AbroadOS: privacy, terms and support pages
+# yoluni
+Yoluni: privacy, terms and support pages
